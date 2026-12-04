@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: webapp:v2
+          image: webapp:v99
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
